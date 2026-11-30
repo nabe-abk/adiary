@@ -8,6 +8,12 @@
 --------------------------------------------------------------------*/
 html {
 	font-family:		sans-serif;
+	text-autospace:		normal;
+	overflow-wrap:		anywhere;
+}
+
+:where(pre), :where(time), input, textarea {
+	text-autospace: no-autospace;
 }
 
 /*--------------------------------------------------------------------
