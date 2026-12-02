@@ -74,10 +74,6 @@ header {
 	font-weight:		inherit;
 }
 
-/* 英単語の途中改行 */
-body {
-	word-wrap:		break-word;
-}
 /* section, article */
 section, article {
 	display:		block;
