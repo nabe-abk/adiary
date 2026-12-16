@@ -475,11 +475,13 @@ $$.init( function(){
 //●table の overflow 対策
 ////////////////////////////////////////////////////////////////////////////////
 $$.dom_init( function($R){
-	const $tbl = $R.findx('div:not(.table-container) table');
+	const $tbl = $R.findx('div.main article div:not(.table-container) table');
 	for(const t of $tbl) {
+		const $tbl = $(t);
 		const $div = $('<div>').addClass('table-container');
-		$(t).replaceWith($div);
-		$div.append(t);
+		$tbl.after($div);
+		$tbl.detach();
+		$div.append($tbl);
 	}
 });
 
